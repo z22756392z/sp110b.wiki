@@ -14,6 +14,11 @@ void DOWHILE(){
     skip(";");
   }
   
+  else{
+    emit("Error");
+    assert(0);
+  }
+}
 ```
 test
 ```c
